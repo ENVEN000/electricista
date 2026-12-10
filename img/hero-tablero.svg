@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" width="560" height="520" role="img" aria-label="Tablero eléctrico general con medidor, interruptor principal, breakers y salidas a motor, iluminación y UPS">
   <defs>
-    <linearGradient id="rk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1f16"/><stop offset="1" stop-color="#1a0e0b"/></linearGradient>
-    <linearGradient id="pn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2d1912"/><stop offset="1" stop-color="#231310"/></linearGradient>
-    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff7a1a" stop-opacity=".34"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f1f1"/><stop offset="1" stop-color="#fff3ea"/></linearGradient>
+    <linearGradient id="pn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7f7f7"/><stop offset="1" stop-color="#ffe9da"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff5a1a" stop-opacity=".16"/><stop offset="1" stop-color="#d40000" stop-opacity="0"/></radialGradient>
     <radialGradient id="lamp" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fff6c8"/><stop offset=".5" stop-color="#ffc44a"/><stop offset="1" stop-color="#ff8a1a"/></radialGradient>
-    <radialGradient id="lampGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffb02e" stop-opacity=".55"/><stop offset="1" stop-color="#ffb02e" stop-opacity="0"/></radialGradient>
-    <linearGradient id="wire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb02e"/><stop offset="1" stop-color="#ff5a1a"/></linearGradient>
+    <radialGradient id="lampGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#111111" stop-opacity=".55"/><stop offset="1" stop-color="#111111" stop-opacity="0"/></radialGradient>
+    <linearGradient id="wire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111111"/><stop offset="1" stop-color="#ff5a1a"/></linearGradient>
     <style>
-      .led-g{fill:#5fd38d;animation:b 2s infinite}.led-o{fill:#ffb02e;animation:b 2.6s infinite}
+      .led-g{fill:#5fd38d;animation:b 2s infinite}.led-o{fill:#111111;animation:b 2.6s infinite}
       .d2{animation-delay:.4s}.d3{animation-delay:.9s}.d4{animation-delay:1.3s}
-      .fl{fill:none;stroke:#fff3d6;stroke-width:2;stroke-linecap:round;stroke-dasharray:2 12;animation:f 1.4s linear infinite}
+      .fl{fill:none;stroke:#ffffff;stroke-width:2;stroke-linecap:round;stroke-dasharray:2 12;animation:f 1.4s linear infinite}
       @keyframes f{to{stroke-dashoffset:-14}}
       @keyframes b{0%,100%{opacity:1}50%{opacity:.25}}
       text{font-family:ui-monospace,Menlo,Consolas,monospace}
@@ -17,83 +17,83 @@
   </defs>
 
   <ellipse cx="280" cy="260" rx="262" ry="244" fill="url(#glow)"/>
-  <ellipse cx="280" cy="506" rx="230" ry="9" fill="#000" opacity=".4"/>
+  <ellipse cx="280" cy="506" rx="230" ry="9" fill="#7a3b1a" opacity=".18"/>
 
   <!-- Acometida y medidor -->
-  <path d="M280 0V66" stroke="#120a08" stroke-width="12" stroke-linecap="round"/>
-  <path d="M280 0V66" stroke="url(#wire)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M280 0V66" stroke="#ececec" stroke-width="12" stroke-linecap="round"/>
+  <path d="M280 0V66" stroke="#e8321a" stroke-width="6" stroke-linecap="round"/>
   <path class="fl" d="M280 0V66"/>
-  <text x="300" y="22" fill="#c9a99b" font-size="9" letter-spacing="1.5">ACOMETIDA</text>
-  <circle cx="280" cy="104" r="40" fill="#120a08" stroke="#ffb02e" stroke-width="2"/>
-  <circle cx="280" cy="104" r="32" fill="none" stroke="#6b3a28" stroke-width="2" stroke-dasharray="2 5"/>
-  <text x="280" y="96" fill="#c9a99b" font-size="9" text-anchor="middle">kWh</text>
-  <rect x="258" y="102" width="44" height="16" rx="3" fill="#2d1912" stroke="#8a4a30"/>
-  <text x="280" y="114" fill="#ffb02e" font-size="12" font-weight="700" text-anchor="middle">0482</text>
-  <text x="228" y="108" fill="#c9a99b" font-size="9" text-anchor="end" letter-spacing="1.5">MEDIDOR</text>
-  <path d="M280 144V172" stroke="#120a08" stroke-width="12" stroke-linecap="round"/>
-  <path d="M280 144V172" stroke="url(#wire)" stroke-width="6" stroke-linecap="round"/>
+  <text x="300" y="22" fill="#333333" font-size="9" letter-spacing="1.5">ACOMETIDA</text>
+  <circle cx="280" cy="104" r="40" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <circle cx="280" cy="104" r="32" fill="none" stroke="#bdbdbd" stroke-width="2" stroke-dasharray="2 5"/>
+  <text x="280" y="96" fill="#333333" font-size="9" text-anchor="middle">kWh</text>
+  <rect x="258" y="102" width="44" height="16" rx="3" fill="#f7f7f7" stroke="#c58b6c"/>
+  <text x="280" y="114" fill="#111111" font-size="12" font-weight="700" text-anchor="middle">0482</text>
+  <text x="228" y="108" fill="#333333" font-size="9" text-anchor="end" letter-spacing="1.5">MEDIDOR</text>
+  <path d="M280 144V172" stroke="#ececec" stroke-width="12" stroke-linecap="round"/>
+  <path d="M280 144V172" stroke="#e8321a" stroke-width="6" stroke-linecap="round"/>
   <path class="fl" d="M280 144V172"/>
 
   <!-- Tablero general -->
-  <rect x="100" y="172" width="360" height="196" rx="10" fill="url(#rk)" stroke="#6b3a28" stroke-width="2"/>
-  <rect x="112" y="188" width="336" height="164" rx="6" fill="url(#pn)" stroke="#8a4a30"/>
-  <rect x="112" y="162" width="124" height="18" rx="2" fill="#ff7a1a"/>
-  <text x="174" y="175" fill="#1a0703" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="1.2">TABLERO GENERAL</text>
+  <rect x="100" y="172" width="360" height="196" rx="10" fill="url(#rk)" stroke="#bdbdbd" stroke-width="2"/>
+  <rect x="112" y="188" width="336" height="164" rx="6" fill="url(#pn)" stroke="#c58b6c"/>
+  <rect x="112" y="162" width="124" height="18" rx="2" fill="#d40000"/>
+  <text x="174" y="175" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="1.2">TABLERO GENERAL</text>
 
   <!-- Interruptor principal -->
-  <rect x="246" y="196" width="68" height="40" rx="5" fill="#120a08" stroke="#ffb02e" stroke-width="2"/>
-  <rect x="256" y="203" width="20" height="26" rx="3" fill="#ff7a1a"/><rect x="284" y="203" width="20" height="26" rx="3" fill="#ff7a1a"/>
-  <rect x="260" y="205" width="12" height="10" rx="2" fill="#ffd166"/><rect x="288" y="205" width="12" height="10" rx="2" fill="#ffd166"/>
-  <text x="280" y="247" fill="#c9a99b" font-size="8" text-anchor="middle" letter-spacing="1.5">PRINCIPAL</text>
-  <path d="M280 236V256" stroke="#ffb02e" stroke-width="3"/>
+  <rect x="246" y="196" width="68" height="40" rx="5" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <rect x="256" y="203" width="20" height="26" rx="3" fill="#d40000"/><rect x="284" y="203" width="20" height="26" rx="3" fill="#d40000"/>
+  <rect x="260" y="205" width="12" height="10" rx="2" fill="#d40000"/><rect x="288" y="205" width="12" height="10" rx="2" fill="#d40000"/>
+  <text x="280" y="247" fill="#333333" font-size="8" text-anchor="middle" letter-spacing="1.5">PRINCIPAL</text>
+  <path d="M280 236V256" stroke="#111111" stroke-width="3"/>
 
   <!-- Barras -->
-  <rect x="124" y="256" width="312" height="4" rx="2" fill="#ffb02e"/>
-  <rect x="124" y="262" width="312" height="4" rx="2" fill="#ff7a1a"/>
+  <rect x="124" y="256" width="312" height="4" rx="2" fill="#111111"/>
+  <rect x="124" y="262" width="312" height="4" rx="2" fill="#d40000"/>
   <rect x="124" y="268" width="312" height="4" rx="2" fill="#e8341c"/>
 
   <!-- Breakers -->
-  <g stroke="#6b3a28" fill="#120a08">
+  <g stroke="#bdbdbd" fill="#ffffff">
     <rect x="130" y="282" width="38" height="44" rx="4"/><rect x="182" y="282" width="38" height="44" rx="4"/><rect x="234" y="282" width="38" height="44" rx="4"/>
     <rect x="286" y="282" width="38" height="44" rx="4"/><rect x="338" y="282" width="38" height="44" rx="4"/><rect x="390" y="282" width="38" height="44" rx="4"/>
   </g>
-  <g stroke="#ffb02e" stroke-width="2.5">
+  <g stroke="#111111" stroke-width="2.5">
     <path d="M149 272V282M201 272V282M253 272V282M305 272V282M357 272V282M409 272V282"/>
   </g>
   <g>
-    <rect x="141" y="290" width="16" height="16" rx="2" fill="#ff7a1a"/><rect x="193" y="290" width="16" height="16" rx="2" fill="#ff7a1a"/>
-    <rect x="245" y="302" width="16" height="16" rx="2" fill="#3a1f16" stroke="#6b3a28"/>
-    <rect x="297" y="290" width="16" height="16" rx="2" fill="#ff7a1a"/><rect x="349" y="290" width="16" height="16" rx="2" fill="#ff7a1a"/><rect x="401" y="290" width="16" height="16" rx="2" fill="#ff7a1a"/>
+    <rect x="141" y="290" width="16" height="16" rx="2" fill="#d40000"/><rect x="193" y="290" width="16" height="16" rx="2" fill="#d40000"/>
+    <rect x="245" y="302" width="16" height="16" rx="2" fill="#f1f1f1" stroke="#bdbdbd"/>
+    <rect x="297" y="290" width="16" height="16" rx="2" fill="#d40000"/><rect x="349" y="290" width="16" height="16" rx="2" fill="#d40000"/><rect x="401" y="290" width="16" height="16" rx="2" fill="#d40000"/>
   </g>
-  <circle class="led-g" cx="149" cy="337" r="3.5"/><circle class="led-g d2" cx="201" cy="337" r="3.5"/><circle cx="253" cy="337" r="3.5" fill="#3a1f16" stroke="#6b3a28"/>
+  <circle class="led-g" cx="149" cy="337" r="3.5"/><circle class="led-g d2" cx="201" cy="337" r="3.5"/><circle cx="253" cy="337" r="3.5" fill="#f1f1f1" stroke="#bdbdbd"/>
   <circle class="led-g d3" cx="305" cy="337" r="3.5"/><circle class="led-o d4" cx="357" cy="337" r="3.5"/><circle class="led-g" cx="409" cy="337" r="3.5"/>
-  <g fill="#c9a99b" font-size="8" text-anchor="middle"><text x="149" y="347">C1</text><text x="201" y="347">C2</text><text x="253" y="347">C3</text><text x="305" y="347">C4</text><text x="357" y="347">C5</text><text x="409" y="347">C6</text></g>
+  <g fill="#333333" font-size="8" text-anchor="middle"><text x="149" y="347">C1</text><text x="201" y="347">C2</text><text x="253" y="347">C3</text><text x="305" y="347">C4</text><text x="357" y="347">C5</text><text x="409" y="347">C6</text></g>
 
   <!-- Salidas -->
-  <g fill="#120a08" stroke="#ffb02e" stroke-width="2"><circle cx="150" cy="368" r="6"/><circle cx="280" cy="368" r="6"/><circle cx="410" cy="368" r="6"/></g>
+  <g fill="#ffffff" stroke="#111111" stroke-width="2"><circle cx="150" cy="368" r="6"/><circle cx="280" cy="368" r="6"/><circle cx="410" cy="368" r="6"/></g>
   <g stroke-linecap="round">
-    <path d="M150 374V402M280 374V402M410 374V402" stroke="#120a08" stroke-width="12"/>
-    <path d="M150 374V402M280 374V402M410 374V402" stroke="url(#wire)" stroke-width="6"/>
+    <path d="M150 374V402M280 374V402M410 374V402" stroke="#ececec" stroke-width="12"/>
+    <path d="M150 374V402M280 374V402M410 374V402" stroke="#e8321a" stroke-width="6"/>
   </g>
   <path class="fl" d="M150 374V402M280 374V402M410 374V402"/>
 
   <!-- Cargas -->
-  <circle cx="150" cy="432" r="30" fill="#120a08" stroke="#ffb02e" stroke-width="2"/>
-  <text x="150" y="442" fill="#ffb02e" font-size="28" font-weight="700" text-anchor="middle">M</text>
-  <text x="150" y="486" fill="#c9a99b" font-size="9" text-anchor="middle" letter-spacing="1.5">MOTOR</text>
+  <circle cx="150" cy="432" r="30" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <text x="150" y="442" fill="#111111" font-size="28" font-weight="700" text-anchor="middle">M</text>
+  <text x="150" y="486" fill="#333333" font-size="9" text-anchor="middle" letter-spacing="1.5">MOTOR</text>
 
   <circle cx="280" cy="430" r="46" fill="url(#lampGlow)"/>
   <circle cx="280" cy="428" r="21" fill="url(#lamp)"/>
-  <rect x="270" y="403" width="20" height="9" rx="2" fill="#b3aca5"/>
-  <text x="280" y="486" fill="#c9a99b" font-size="9" text-anchor="middle" letter-spacing="1.5">ILUMINACIÓN</text>
+  <rect x="270" y="403" width="20" height="9" rx="2" fill="#8d867f"/>
+  <text x="280" y="486" fill="#333333" font-size="9" text-anchor="middle" letter-spacing="1.5">ILUMINACIÓN</text>
 
-  <rect x="372" y="408" width="76" height="48" rx="6" fill="#120a08" stroke="#ffb02e" stroke-width="2"/>
-  <text x="410" y="430" fill="#ffb02e" font-size="14" font-weight="700" text-anchor="middle">UPS</text>
-  <rect x="392" y="438" width="36" height="9" rx="2" fill="none" stroke="#6b3a28"/><rect x="394" y="440" width="22" height="5" rx="1" fill="#5fd38d"/>
-  <text x="410" y="486" fill="#c9a99b" font-size="9" text-anchor="middle" letter-spacing="1.5">RESPALDO</text>
+  <rect x="372" y="408" width="76" height="48" rx="6" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+  <text x="410" y="430" fill="#111111" font-size="14" font-weight="700" text-anchor="middle">UPS</text>
+  <rect x="392" y="438" width="36" height="9" rx="2" fill="none" stroke="#bdbdbd"/><rect x="394" y="440" width="22" height="5" rx="1" fill="#5fd38d"/>
+  <text x="410" y="486" fill="#333333" font-size="9" text-anchor="middle" letter-spacing="1.5">RESPALDO</text>
 
   <!-- Puesta a tierra -->
   <path d="M100 318H54V396" fill="none" stroke="#5fd38d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M38 396H70M44 404H64M50 412H58" stroke="#5fd38d" stroke-width="3" stroke-linecap="round"/>
-  <text x="54" y="432" fill="#c9a99b" font-size="9" text-anchor="middle" letter-spacing="1.5">TIERRA</text>
+  <text x="54" y="432" fill="#333333" font-size="9" text-anchor="middle" letter-spacing="1.5">TIERRA</text>
 </svg>
