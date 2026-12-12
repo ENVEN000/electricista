@@ -86,3 +86,14 @@ dl.facts dt{opacity:1;color:#333}
 .head-art{position:absolute;right:24px;top:50%;transform:translateY(-50%);width:300px;margin:0}}
 .sec-art img,.head-art img{width:100%;height:auto;display:block}
 @media(max-width:999px){.sectores-grid{grid-template-columns:1fr}.sec-art,.head-art{width:220px;margin:14px 0 0}}
+
+.zmap{margin:0 0 32px;border:2px solid #111;border-radius:8px;background:#fff;padding:12px;box-shadow:6px 6px 0 #d40000}
+.zmap svg{width:100%;height:auto;display:block}
+.zmap .avila{fill:#e4e6e9}.zmap .rio{fill:none;stroke:#9fc6e0;stroke-width:4;stroke-linecap:round}
+.zmap a polygon{fill:#f4f4f6;stroke:#111;stroke-width:2.5;stroke-linejoin:round;transition:fill .2s}
+.zmap a:hover polygon,.zmap a:focus polygon{fill:#ffb3b3}
+.zmap circle{fill:#d40000;stroke:#fff;stroke-width:3}
+.zmap a text{font:700 19px Arial,sans-serif;fill:#111;text-anchor:middle;paint-order:stroke;stroke:#fff;stroke-width:5px}
+.zmap .n,.zmap .lg{font:600 15px Arial,sans-serif;fill:#333}
+.zmap figcaption{font-size:.9rem;color:#333;margin-top:8px}
+@media(max-width:600px){.zmap a text{font-size:30px}}
